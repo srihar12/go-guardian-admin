@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Velour — Salon Admin",
+  "description": "Private management console for Atelier Velour Beauty & Bridal Studio covering services, offers, appointments, slots, clients, payments, gallery, reviews, and website content.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
