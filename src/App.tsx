@@ -420,7 +420,7 @@ export default function App() {
         ]);
         pushToast('success', 'Offer saved to MongoDB', `${offer.title} added.`);
       } else {
-        const res = await fetch(`http://localhost:5000/api/content/offers/${offer.id}`, {
+        const res = await fetch(`https://parlour-backend-a2c7.onrender.com/api/content/offers/${offer.id}`, {
           method: 'PUT',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify(payload),
@@ -458,7 +458,7 @@ export default function App() {
     const next = !target.isActive;
 
     try {
-      await fetch(`http://localhost:5000/api/content/offers/${id}`, {
+      await fetch(`https://parlour-backend-a2c7.onrender.com/api/content/offers/${id}`, {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ isActive: next, status: next ? 'Active' : 'Expired' }),
@@ -588,7 +588,7 @@ export default function App() {
         ]);
         pushToast('success', 'Image saved to MongoDB', `${item.title} added to gallery.`);
       } else {
-        const res = await fetch(`http://localhost:5000/api/content/gallery/${item.id}`, {
+        const res = await fetch(`https://parlour-backend-a2c7.onrender.com/api/content/gallery/${item.id}`, {
           method: 'PUT',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify(payload),
@@ -621,7 +621,7 @@ export default function App() {
     const next = !target.visible;
 
     try {
-      await fetch(`http://localhost:5000/api/content/gallery/${id}`, {
+      await fetch(`https://parlour-backend-a2c7.onrender.com/api/content/gallery/${id}`, {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ visible: next }),

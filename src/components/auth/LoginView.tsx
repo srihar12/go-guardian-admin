@@ -8,7 +8,7 @@ interface LoginViewProps {
   onLogin: (email: string) => void;
 }
 
-const API_ADMIN_AUTH = 'http://localhost:5000/api/admin/auth';
+const API_ADMIN_AUTH = 'https://parlour-backend-a2c7.onrender.com/api/admin/auth';
 
 export const LoginView: React.FC<LoginViewProps> = ({ onLogin }) => {
   const [checkingSetup, setCheckingSetup] = useState(true);

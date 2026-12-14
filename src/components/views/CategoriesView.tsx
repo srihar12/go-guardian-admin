@@ -13,7 +13,7 @@ interface CategoriesViewProps {
   onDeleteCategory: (id: string) => void;
 }
 
-const API_BASE = 'http://localhost:5000/api/content/categories';
+const API_BASE = 'https://parlour-backend-a2c7.onrender.com/api/content/categories';
 
 function slugify(value: string): string {
   return value

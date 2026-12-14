@@ -36,7 +36,7 @@ interface RegisteredUserRecord {
   phoneNumber?: string;
 }
 
-const API_APPOINTMENTS = 'http://localhost:5000/api/appointments';
+const API_APPOINTMENTS = 'https://parlour-backend-a2c7.onrender.com/api/appointments';
 
 export const AppointmentsView: React.FC<AppointmentsViewProps> = ({
   appointments,
@@ -74,9 +74,9 @@ export const AppointmentsView: React.FC<AppointmentsViewProps> = ({
     let isMounted = true;
     async function loadRegisteredUsers() {
       const endpoints = [
-        'http://localhost:5000/api/auth/users',
-        'http://localhost:5000/api/users',
-        'http://localhost:5000/api/customers',
+        'https://parlour-backend-a2c7.onrender.com/api/auth/users',
+        'https://parlour-backend-a2c7.onrender.com/api/users',
+        'https://parlour-backend-a2c7.onrender.com/api/customers',
       ];
       for (const url of endpoints) {
         try {
@@ -262,7 +262,7 @@ export const AppointmentsView: React.FC<AppointmentsViewProps> = ({
       onReschedule(rescheduleTarget.id, newDate, newTimeSlot);
       setRescheduleTarget(null);
     } catch {
-      setRescheduleError('Unable to reach backend server (http://localhost:5000).');
+      setRescheduleError('Unable to reach backend server (https://parlour-backend-a2c7.onrender.com).');
     } finally {
       setIsSavingReschedule(false);
     }

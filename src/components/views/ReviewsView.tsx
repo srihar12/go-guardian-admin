@@ -11,7 +11,7 @@ interface ReviewsViewProps {
   onToggleFeatured: (id: string) => void;
 }
 
-const API_REVIEWS = 'http://localhost:5000/api/content/reviews';
+const API_REVIEWS = 'https://parlour-backend-a2c7.onrender.com/api/content/reviews';
 
 export const ReviewsView: React.FC<ReviewsViewProps> = ({
   reviews,

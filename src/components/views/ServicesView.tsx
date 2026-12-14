@@ -20,7 +20,7 @@ interface ServicesViewProps {
   onToggleVisibility: (id: string) => void;
 }
 
-const API_CATEGORIES_URL = 'http://localhost:5000/api/content/categories';
+const API_CATEGORIES_URL = 'https://parlour-backend-a2c7.onrender.com/api/content/categories';
 
 // Compresses base64 data URLs so large uploaded photos save reliably to MongoDB
 function compressDataUrl(dataUrl: string, maxWidth = 1000, quality = 0.8): Promise<string> {
